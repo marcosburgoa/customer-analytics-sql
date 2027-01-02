@@ -8,6 +8,14 @@ O público-alvo é um executivo de negócio. Por isso, o resultado é um relató
 
 > A empresa é real e seu nome não é citado em nenhum lugar do projeto. A base bruta **não** está no repositório, e todos os resultados publicados são agregados.
 
+## Por onde começar
+
+1. Leia [`docs/RESUMO.md`](docs/RESUMO.md): meia página com a pergunta, o método e o resultado.
+2. Abra `reports/relatorio.html` no navegador (não abra no editor de texto).
+3. Leia `sql/` na ordem 01 a 08, depois `notebooks/01_analise_rfm.ipynb`. Eles são o caminho de aprendizado: mostram o raciocínio passo a passo.
+4. Ficou em dúvida com um termo? Procure em [`docs/GLOSSARIO.md`](docs/GLOSSARIO.md).
+5. Só depois, se quiser ver como foi feito por dentro, abra `src/` e `main.py`.
+
 ## Entregas
 
 | Entrega | Arquivo |
