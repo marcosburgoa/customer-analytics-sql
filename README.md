@@ -68,12 +68,18 @@ python main.py
 O `main.py` cria o banco em `data/varejo.db`, roda os SQLs, executa o notebook e gera `reports/relatorio.html` (cerca de 1 minuto e meio).
 Sem a base bruta dá para abrir o relatório e rodar os testes (`python -m pytest`); os testes que dependem do banco são ignorados.
 
+## Para fixar
+
+- Cinco lições do projeto: [`docs/APRENDIZADOS.md`](docs/APRENDIZADOS.md).
+- Testes para ler como exemplo (os nomes são frases): `tests/test_validacoes.py::test_validacoes_sql_sem_violacoes` e `tests/test_validacoes.py::test_nome_do_cliente_nao_esta_no_banco`.
+
 ## Privacidade
 
 - A base bruta, o banco (`data/`, `*.db`, `*.csv`, `*.parquet`) ficam fora do Git.
 - O **nome do cliente nunca entra no banco**, e o identificador vira um código anônimo.
 - O relatório usa só tabelas agregadas; grupos com menos de 30 clientes não são exibidos.
 - `tests/test_validacoes.py` verifica identificadores e, opcionalmente, termos proibidos (variável `TERMOS_PROIBIDOS`) em todos os arquivos publicáveis.
+- Regra de rotina nos cinco projetos: dados brutos e arquivos tratados nunca vão para o Git (o `.gitignore` é o mesmo em todos), e só tabelas agregadas, sem grupos pequenos, são publicadas.
 
 ## Limitações
 
