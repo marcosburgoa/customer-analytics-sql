@@ -3,7 +3,10 @@
 *.parquet
 *.db
 *.sqlite
+*.joblib
+*.gz
 .venv/
+.env
 __pycache__/
 .ipynb_checkpoints/
-.env
+.pytest_cache/
